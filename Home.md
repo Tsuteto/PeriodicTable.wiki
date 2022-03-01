@@ -1,0 +1,49 @@
+# CSSで元素周期表
+CSSで元素周期表をデザインしてみたやつを飾っています。  
+壁紙は5K解像度ですが、4Kや2Kでも16:9のモニタであれば使えるはず。
+
+- 日本語 - 元素名が日本語。
+- 英語 - 元素名が英語（イギリス表記）。
+- 漢字版 - 元素記号が中国の全国科学技術名詞審定委員会の定める漢字※で、元素名は日本語名。  
+（※できるだけ日本の字形としています。フォントの都合で繁体字体になっているものもあるためアバウトです。）
+
+---
+
+## Skin #3: Neon (colored)
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-jp-5k.png">
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon2&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon2&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-en-5k.png
+### 漢字版
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon2&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-kanji-5k.png
+
+## Skin #2: Neon
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon-jp-5k.png">
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon-en-5k.png
+### 漢字版
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon-kanji-5k.png
+
+## Skin #1: Square
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/square-jp-5k.png">
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=square&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/square-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=square&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/square-en-5k.png
+### 漢字版
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=square&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/square-kanji-5k.png
