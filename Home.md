@@ -1,15 +1,18 @@
 CSSで元素周期表をデザインしてみたやつを飾っています。  
-壁紙は5K解像度ですが、4Kや2Kでも16:9のモニタであれば使えるはず。
+壁紙は5K解像度ですが、4K(3840x2160)でも2K(1920x1080)でも16:9のモニタであれば使えるはず。
 
 - 日本語 - 元素名が日本語。
 - 英語 - 元素名が英語（イギリス表記）。
 - 漢字版 - 元素記号が中国の全国科学技術名詞審定委員会の定める漢字※で、元素名は日本語名。  
-（※できるだけ日本の字形としています。フォントの都合で繁体字体になっているものもあるためアバウトです。）
+（※できるだけ日本の字形としています。フォントの都合で繁体字形になっているものもあるためアバウトです。）
 
 ---
 
 ## Skin #3: Neon (colored)
-<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-jp-5k.png">
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-thumb.png">
+
+▲キラキラネオンのイメージ  
+text-shadow、box-shadow、filter: drop-shadow()といった影の効果で光の演出。定番の応用だね。
 
 ### 日本語
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon2&mode=jp
@@ -22,7 +25,9 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 - 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-kanji-5k.png
 
 ## Skin #2: Neon
-<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon-jp-5k.png">
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon-thumb.png">
+
+▲同じくネオンだけどブルー一色で落ち着いた感じ
 
 ### 日本語
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=neon&mode=jp
@@ -35,7 +40,10 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 - 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/neon-kanji-5k.png
 
 ## Skin #1: Square
-<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/square-jp-5k.png">
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/square-thumb.png">
+
+▲スタイリッシュな感じ  
+まずはGridデザインのgrid-template-areasで周期表の並びを定義してみた。
 
 ### 日本語
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=square&mode=jp
