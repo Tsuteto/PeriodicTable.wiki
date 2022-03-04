@@ -11,7 +11,7 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 ## Skin #4: Tube
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/tube-thumb.png">
 
-▲解像度の粗いブラウン管みたいな？
+▲解像度の粗いブラウン管みたいな？  
 background: linear-gradient()の応用でモニタのRGB画素パターンを描いてmix-blend-modeで合成。  
 拡大するとRGBの画素が光ってシミュレートしてるのが分かる。  
 でも液晶でも同じことをやっているので別にブラウン管というわけでもない。。  
