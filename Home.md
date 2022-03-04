@@ -8,6 +8,25 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #4: Tube
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/tube-thumb.png">
+
+▲解像度の粗いブラウン管みたいな？
+background: linear-gradient()の応用でモニタのRGB画素パターンを描いてmix-blend-modeで合成。  
+拡大するとRGBの画素が光ってシミュレートしてるのが分かる。  
+でも液晶でも同じことをやっているので別にブラウン管というわけでもない。。  
+漢字版はそれらしいフォントがないので一応表示できるよレベル。
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/tube-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-5k.png
+### 漢字版(Beta)
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-5k.png
+
 ## Skin #3: Neon (colored)
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-thumb.png">
 
