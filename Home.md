@@ -25,7 +25,7 @@ background: linear-gradient()の応用でモニタのRGB画素パターンを描
 ### 英語
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=en
 - 壁紙 - [5K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-5k.png)、[4K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-4k.png)、[2K(フルHD)](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-2k.png)
-### 漢字版(Beta)
+### 漢字版（仮）
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=kanji
 - 壁紙 - [5K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-5k.png)、[4K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-4k.png)、[2K(フルHD)](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-2k.png)
 
