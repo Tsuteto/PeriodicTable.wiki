@@ -17,15 +17,17 @@ background: linear-gradient()の応用でモニタのRGB画素パターンを描
 でも液晶でも同じことをやっているので別にブラウン管というわけでもない。。  
 漢字版はそれらしいフォントがないので一応表示できるよレベル。
 
+今回ドット依存なので壁紙は複数の解像度を用意しました💦
+
 ### 日本語
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=jp
-- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/tube-jp-5k.png
+- 壁紙 - [5K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-jp-5k.png)、[4K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-jp-4k.png)、[2K(フルHD)](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-jp-2k.png)
 ### 英語
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=en
-- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-5k.png
+- 壁紙 - [5K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-5k.png)、[4K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-4k.png)、[2K(フルHD)](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-en-2k.png)
 ### 漢字版(Beta)
 - 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=tube&mode=kanji
-- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-5k.png
+- 壁紙 - [5K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-5k.png)、[4K](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-4k.png)、[2K(フルHD)](https://tsuteto.github.io/PeriodicTable/wallpapers/tube-kanji-2k.png)
 
 ## Skin #3: Neon (colored)
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/neon2-thumb.png">
