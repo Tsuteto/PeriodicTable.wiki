@@ -8,6 +8,24 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #5: Textbook
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/textbook-thumb.png">
+
+▲古い専門書のような無骨感、ごちゃごちゃ感がまたエモい  
+filterで印刷の滲みを表現してみた。  
+各元素パラメータのデータはウィキペディアまたは[PubChem](https://pubchem.ncbi.nlm.nih.gov/periodic-table/)より頂いてます。
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=textbook&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/textbook-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=textbook&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/textbook-en-5k.png
+### 漢字版
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=textbook&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/textbook-kanji-5k.png
+
+
 ## Skin #4: Tube
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/tube-thumb.png">
 
