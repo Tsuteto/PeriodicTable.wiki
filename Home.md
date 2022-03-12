@@ -8,6 +8,23 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #6: Cal
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/cal-thumb.png">
+
+▲カレンダー風。空白の部分に予定を書き込んでみよう（？？？）  
+表の形している他のものを模倣してみたら面白いんじゃないかと思ってやってみたけど。。   
+なりきれていない。残念。
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=cal&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/cal-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=cal&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/cal-en-5k.png
+### 漢字版
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=cal&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/cal-kanji-5k.png
+
 ## Skin #5: Textbook
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/textbook-thumb.png">
 
