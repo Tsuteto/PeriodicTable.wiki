@@ -8,6 +8,24 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #7: Eba (cannot be Eva)
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/eba-thumb.png">
+
+▲エヴァじゃないです  
+素人デザインだしマティスってフォント使ってないしおこがましい。  
+とにかくclip-pathとかいうすげぇやつを知ってしまった。  
+各元素の枠のデザインもCSS！何でもできそう！！（ただし曲線はsvgに頼るしかない模様）
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=eba&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/eba-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=eba&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/eba-en-5k.png
+### 漢字版
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=eba&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/eba-kanji-5k.png
+
 ## Skin #6: Cal
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/cal-thumb.png">
 
