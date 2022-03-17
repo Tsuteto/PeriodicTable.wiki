@@ -8,6 +8,24 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #8: Pastel
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/pastel-thumb.png">
+
+▲カワイイ感じのパステルカラー  
+引き出しは多い方がいいから挑戦してみたの。カワイイ感じ出せてる？  
+まるっこい★はさすがにCSSでは無理でSVGだよ。  
+漢字版は丸ゴシック体がなくて角ゴシックになったけどウマ娘感ある。不思議だね。
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=pastel&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/pastel-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=pastel&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/pastel-en-5k.png
+### 漢字版
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=pastel&mode=kanji
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/pastel-kanji-5k.png
+
 ## Skin #7: Eba (cannot be Eva)
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/eba-thumb.png">
 
