@@ -8,6 +8,22 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #9: Panel
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/panel-thumb.png">
+
+▲繁華街でよく見かける電飾看板を並べた感じ  
+background: linear-gradient()で蛍光灯の光の放射を表現してみた。  
+拡張周期表とは未知の8周期以降の元素を加えたもので、ピューッコ(Pyykkö)さんが研究発表した並びです。  
+なんでも原子核から距離が離れると物理学が絡んできて電子の増え方が不規則になっていくみたい。  
+ある理論で存在しうるとされる173番まで。ウィキペの受け売りだけど。
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=panel&mode=jp
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/panel-jp-5k.png
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=panel&mode=en
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/panel-en-5k.png
+
 ## Skin #8: Pastel
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/pastel-thumb.png">
 
