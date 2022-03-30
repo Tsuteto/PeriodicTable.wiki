@@ -8,6 +8,30 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #11: LCD (Dark)
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/lcd-dark-thumb.png">
+
+▲無限に懐かしい5x7ドットキャラクタのLCDディスプレイ  
+7セグとか好きなんだけど今回相性悪いのでそれならばと。  
+神がフォントを作られていたので、それに合うドットマトリクスな背景を例によってbackgroundでちまちま描いて力づくで重ね合わせた感じ。
+
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=lcd-dark&mode=en  
+↑表示には[LCD 5x7 FONT](http://lcd5x7font.tobiiro.jp/)が必要です
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/lcd-dark-en-5k.png
+
+## Skin #10: LCD
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/lcd-thumb.png">
+
+▲明るいバージョンのモノクロ液晶  
+こっちのがエモくてすき。。だけど物足りなさがある。  
+昔の電子手帳を思い出すね。
+
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=lcd&mode=en  
+↑表示には[LCD 5x7 FONT](http://lcd5x7font.tobiiro.jp/)が必要です
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/lcd-en-5k.png
+
 ## Skin #9: Panel
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/panel-thumb.png">
 
