@@ -8,6 +8,21 @@ CSSで元素周期表をデザインしてみたやつを飾っています。
 
 ---
 
+## Skin #12: Notebook
+<img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/notebook-thumb.png">
+
+▲ノートと言ったらおなじみのデザイン  
+手書き感のあるデザインを考えたところノートになったってわけよ。  
+変数を使ってうまく罫線と同期が取れた。  
+
+### 日本語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=notebook&mode=jp  
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/notebook-jp-5k.png
+
+### 英語
+- 画面 - https://tsuteto.github.io/PeriodicTable/periodictable.html?skin=notebook&mode=en  
+- 壁紙 - https://tsuteto.github.io/PeriodicTable/wallpapers/notebook-en-5k.png
+
 ## Skin #11: LCD (Dark)
 <img width="800" src="https://tsuteto.github.io/PeriodicTable/wallpapers/lcd-dark-thumb.png">
 
